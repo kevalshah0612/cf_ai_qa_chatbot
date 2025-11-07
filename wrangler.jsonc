@@ -1,0 +1,27 @@
+{
+  "name": "cf_ai_qa_chatbot",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-12-18",
+  "assets": {
+    "directory": "public"
+  },
+  "env": {
+    "production": {
+      "name": "cf_ai_qa_chatbot-production"
+    }
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "chatbot_db",
+      "database_id": "050ff1b4-fef2-43fd-9ad9-65d21ad1160e",
+      "migrations_dir": "src/migrations"
+    }
+  ],
+  "vars": {
+    "CHAT_HISTORY_LIMIT": "50"
+  }
+}
